@@ -1,0 +1,1 @@
+{"n_data": 51733, "n_test": 7760, "accuracy": 0.8195876288659794, "f1_macro": 0.649734673782259, "dist": {"positif": 24552, "negatif": 24125, "netral": 3056}, "labels": ["negatif", "netral", "positif"], "cm": [[3058, 370, 191], [266, 121, 71], [325, 177, 3181]]}

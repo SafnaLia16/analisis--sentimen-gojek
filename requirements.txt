@@ -1,0 +1,6 @@
+flask
+scikit-learn
+joblib
+pandas
+gunicorn
+# opsional untuk IndoBERT: torch transformers
